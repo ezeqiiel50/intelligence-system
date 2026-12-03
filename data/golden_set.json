@@ -1,0 +1,7 @@
+[
+  {"pregunta": "¿Cómo envío parámetros de query string en un GET con requests?", "documento_id_esperado": "quickstart"},
+  {"pregunta": "¿Cómo uso HTTPBasicAuth o un token Bearer en una petición?", "documento_id_esperado": "authentication"},
+  {"pregunta": "¿Cómo reutilizo conexiones y cookies entre peticiones con Session?", "documento_id_esperado": "sessions"},
+  {"pregunta": "¿Cómo configuro reintentos con HTTPAdapter, Retry y backoff_factor?", "documento_id_esperado": "timeouts_retries"},
+  {"pregunta": "¿Cómo descargo un archivo grande con stream=True e iter_content?", "documento_id_esperado": "streaming_uploads"}
+]
