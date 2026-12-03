@@ -16,7 +16,6 @@ services:
     env_file:
       - .env
     environment:
-      # Dentro de la red de Docker, Phoenix se llama "phoenix", no "localhost"
       - PHOENIX_COLLECTOR_ENDPOINT=http://phoenix:6006
       - CHECKPOINT_DB_PATH=/app/data/checkpoints.sqlite
       - CHUNKS_FILE=/app/data/chunks.jsonl
